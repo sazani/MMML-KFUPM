@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Multimodal Machine Learning</title>
+<meta name="claude:search" content="Course website for a graduate elective in multimodal machine learning: syllabus, 16-week schedule, homework, team project, grading and policies. Students filter the schedule and look up deadlines. It opens on a drawn desert sunset whose caption, sound and picture regions are linked. Also a class homepage or syllabus page.">
+<meta name="description" content="Graduate course in multimodal machine learning: syllabus, weekly schedule, homework, project and grading.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300;400;500;600&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav aria-label="Sections"><div class="scroll">
+  <a href="#about">About</a><a href="#schedule">Schedule</a><a href="#homework">Homework</a><a href="#project">Project</a><a href="#grading">Grading</a><a href="#policies">Policies</a><a href="#resources">Resources</a>
+</div></nav>
+
+<header class="hero">
+  <div class="title">
+    <h1>Multimodal Machine Learning</h1>
+    <p>Build models that learn from and reason across text, audio, images, video and sensor signals.</p>
+    <p class="meta" id="meta">Graduate elective, 15 weeks and a final exam. Taught by Dr. Sadam Al-Azani.</p>
+  </div>
+  <svg class="scene" viewBox="0 0 1200 440" preserveAspectRatio="xMaxYMax slice" role="img" aria-label="A falcon landing on a post beside a tall palm in the desert at sunset, with a box around each thing the caption names">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0c4a57"/><stop offset=".45" stop-color="#3d8288"/><stop offset=".8" stop-color="#f6b37f"/></linearGradient>
+      <path id="fr" d="M0 0C28-40 92-46 138 22C120 6 112 6 108 8C100-6 92-4 88-2C78-14 70-11 66-9C50-16 30-10 0 0Z"/>
+    </defs>
+    <rect width="1200" height="440" fill="url(#sky)"/>
+    <circle cx="655" cy="296" r="96" fill="#fbd3a4" opacity=".45"/><circle cx="655" cy="296" r="62" fill="#fff1d6"/>
+    <path d="M0 330C150 290 290 300 430 322S760 290 900 312 1110 290 1200 304V440H0Z" fill="#c9806a"/>
+    <path d="M0 366C180 318 360 330 560 360S900 330 1200 350V440H0Z" fill="#93525a"/>
+    <path d="M300 440C520 380 700 372 860 392S1100 376 1200 384V440Z" fill="#5b3547"/>
+    <path d="M0 400C160 372 320 392 520 440H0Z" fill="#5b3547"/>
+    <g fill="#14303a">
+      <path d="M1018 398C1030 320 1034 220 1016 128L1030 126C1052 220 1052 320 1048 398Z"/>
+      <g transform="translate(1022 128)"><use href="#fr" transform="rotate(-62)"/><use href="#fr" transform="rotate(-28)"/><use href="#fr" transform="rotate(8)"/><use href="#fr" transform="rotate(42) scale(.8)"/><use href="#fr" transform="scale(-1 1) rotate(-50)"/><use href="#fr" transform="scale(-1 1) rotate(-16)"/><use href="#fr" transform="scale(-1 1) rotate(18)"/><use href="#fr" transform="scale(-1 1) rotate(48) scale(.8)"/></g>
+      <path d="M818 296L834 294L838 398H814Z"/>
+    </g>
+    <path d="M1034 126C1052 220 1052 320 1048 398H1042C1046 320 1046 220 1030 126Z" fill="#b9705f"/>
+    <g>
+      <path d="M822 226C812 180 776 142 728 128C742 142 744 148 746 154C738 152 734 153 732 154C746 162 752 168 756 176C750 175 746 176 744 178C764 190 782 214 800 240Z" fill="#2b4a52"/>
+      <path d="M792 246L752 290L764 292L770 298L812 262Z" fill="#2b4a52"/>
+      <path d="M784 254C790 230 818 212 842 212C850 202 866 200 872 210L880 216L871 219C868 236 852 262 826 272C806 278 786 272 784 254Z" fill="#f7ead7"/>
+      <path d="M842 212C850 202 866 200 872 210L864 213C862 220 858 224 854 224C850 220 846 216 842 212Z" fill="#14303a"/>
+      <path d="M870 209L881 217L871 219Z" fill="#f6b37f"/><circle cx="862" cy="210" r="2.2" fill="#fff1d6"/>
+      <path d="M806 240C808 190 836 146 896 116C886 132 886 138 886 144C894 141 898 141 902 142C888 154 884 160 882 168C888 166 892 167 894 168C876 188 860 222 834 248C824 254 810 252 806 240Z" fill="#14303a"/>
+      <path d="M820 270L822 294M834 266L832 293" stroke="#f6b37f" stroke-width="5" stroke-linecap="round"/>
+    </g>
+    <g id="boxes" fill="none">
+      <rect data-k="0" x="718" y="104" width="196" height="202"/>
+      <rect data-k="1" x="738" y="106" width="428" height="300"/>
+      <rect data-k="2" x="886" y="8" width="284" height="394"/>
+      <rect data-k="3" x="582" y="222" width="146" height="146"/>
+    </g>
+  </svg>
+  <div class="align">
+    <div id="phr" role="group" aria-label="Caption phrases"></div>
+    <p>One moment in three modalities. Choose a phrase to find it in the picture and in the sound. Matching them is the alignment problem of week 9. (Drawn for illustration.)</p>
+  </div>
+</header>
+
+<main id="main">
+<section id="now" hidden></section>
+
+<section id="about">
+  <h2>About the course</h2>
+  <div class="two">
+    <div>
+      <p>The course covers data preparation and preprocessing, representation learning, fusion, alignment and grounding, multimodal transformers and large language models, reasoning and generation, with attention to robustness, evaluation and responsible AI. You apply the material in hands-on assignments and a semester-long team project.</p>
+      <h3>By the end you will be able to</h3>
+      <ul class="lo">
+        <li>Explain core concepts: representation, fusion, alignment, reasoning, generation and transference across text, audio, visual and signal modalities. <small>CLO 1.1</small></li>
+        <li>Integrate and preprocess multimodal data, handling heterogeneity and interdependencies between modalities. <small>CLO 2.1</small></li>
+        <li>Apply state-of-the-art techniques to real tasks such as affect recognition, language–vision grounding and multimodal language processing. <small>CLO 2.2</small></li>
+        <li>Design, analyze and present the outcomes of a research project. <small>CLO 2.3</small></li>
+        <li>Critically evaluate the societal impact, fairness and potential biases of multimodal AI systems. <small>CLO 3.1</small></li>
+      </ul>
+    </div>
+    <dl id="info"></dl>
+  </div>
+</section>
+
+<section id="schedule" class="tint">
+  <h2>Schedule</h2>
+  <div class="bar"><p id="snote"></p>
+    <div class="seg" role="group" aria-label="Filter weeks"><button id="f-all" aria-pressed="true">All weeks</button><button id="f-due" aria-pressed="false">Weeks with deadlines</button></div></div>
+  <ol id="weeks"></ol>
+  <noscript>Turn on JavaScript to see the schedule, homework and grading.</noscript>
+</section>
+
+<section id="homework">
+  <h2>Homework and paper presentation</h2>
+  <p class="lead">Homework is individual. Each assignment has a written part (derivations and short answers, about 30%) and a coding part (about 70%), submitted as a notebook and a PDF.</p>
+  <div id="hw"></div>
+  <div class="paper">
+    <div><h3>Paper presentation, 10%</h3>
+    <p>Each student presents a paper from 2025–2026 in week 10: 20 minutes, then leads 10 minutes of class discussion. Choose from the approved list, or get approval in advance. Eligible venues are CVPR, ICCV, ECCV, NeurIPS, ICML, ICLR, ACL and EMNLP.</p></div>
+    <ul><li><b>40%</b> Understanding</li><li><b>30%</b> Clarity of slides and talk</li><li><b>20%</b> Critical analysis of strengths and weaknesses</li><li><b>10%</b> Leading the discussion</li></ul>
+  </div>
+</section>
+
+<section id="project" class="deep">
+  <h2>Term project</h2>
+  <p class="lead">Teams of 3–4 carry out original research on a multimodal problem. A project must use at least two modalities and test at least one hypothesis about how they interact. Projects on Arabic or regional data (speech, documents, video or social media) are encouraged.</p>
+  <ol id="steps"></ol>
+  <h3>What excellent final work looks like</h3>
+  <div id="rub"></div>
+  <p class="lead">Each team submits a peer-evaluation form with the presentation and with the final report. Based on these forms and the commit history, a student’s project grade can move up or down by up to 20% of that grade.</p>
+</section>
+
+<section id="grading">
+  <h2>Grading</h2>
+  <div id="gr"></div>
+  <div class="two eq">
+    <div><h3>Exams</h3><p>Both exams are on paper, with multiple-choice and short-answer questions and a few short calculations, such as a DTW cell, a softmax over attention scores or a tensor-fusion size. The midterm covers weeks 1–8. The final is comprehensive.</p></div>
+    <div><h3>Letter grades</h3><p>Letter grades follow the department’s scale, to be announced. HW0 is required but ungraded.</p></div>
+  </div>
+</section>
+
+<section id="policies" class="tint">
+  <h2>Policies</h2>
+  <div class="pol">
+    <div><h3>Late work</h3><p>You have 4 late days for the semester, for homework only, at most 2 per assignment. After that, 10% is deducted per day. Project deliverables and the paper presentation cannot be late.</p></div>
+    <div><h3>Generative AI tools</h3><p>Allowed for coding help, debugging and language editing, if you disclose it in a short statement with each submission. Not allowed in exams or for writing the analysis sections of reports. You are responsible for every claim and line of code you submit.</p></div>
+    <div><h3>Academic integrity</h3><p>You may discuss ideas, but write your own code and answers and name the people you discussed with. Copied code or text, or undisclosed AI-generated work, is reported under the university’s integrity policy.</p></div>
+    <div><h3>Attendance</h3><p>Expected at all lectures, and required at paper sessions and project presentations. Unexcused absences follow the university’s attendance rules.</p></div>
+    <div><h3>Accessibility</h3><p>If you need accommodations, contact the university’s disability services and the instructor in the first two weeks.</p></div>
+    <div><h3>Communication</h3><p>Announcements go on the learning platform. Ask in the course forum first, and use email for personal matters. Expect a reply within 2 working days.</p></div>
+  </div>
+</section>
+
+<section id="resources">
+  <h2>Resources</h2>
+  <p class="lead">There is no required textbook. The main text is a survey paper, and each lecture adds one or two assigned papers.</p>
+  <dl class="res">
+    <dt>Main text</dt><dd>Liang, Zadeh and Morency (2022), <a href="https://arxiv.org/abs/2209.03430">Foundations &amp; Trends in Multimodal Machine Learning</a></dd>
+    <dt>Survey</dt><dd>Xu, Zhu and Clifton (2023), Multimodal learning with transformers: A survey, IEEE TPAMI</dd>
+    <dt>Books</dt><dd>Jurafsky and Martin, <a href="https://web.stanford.edu/~jurafsky/slp3/">Speech and Language Processing</a>, 3rd ed.<br>Oviatt et al. (2017–2019), The Handbook of Multimodal-Multisensor Interfaces, Vols. 1–3</dd>
+    <dt>Transformer primers</dt><dd>Alammar, <a href="https://jalammar.github.io/illustrated-transformer/">The Illustrated Transformer</a><br>Harvard NLP, <a href="https://nlp.seas.harvard.edu/annotated-transformer/">The Annotated Transformer</a></dd>
+    <dt>Reference course</dt><dd><a href="https://cmu-mmml.github.io/">CMU 11-777 Multimodal Machine Learning</a></dd>
+    <dt>Software</dt><dd>Python, PyTorch, Hugging Face Transformers and Datasets; POT (optimal transport) and tslearn (DTW) for the alignment homework</dd>
+    <dt>Compute</dt><dd>Google Colab is enough for homework. Project compute is to be announced.</dd>
+  </dl>
+</section>
+</main>
+<footer><p>Multimodal Machine Learning, Dr. Sadam Al-Azani. The original lecture slides come from <a href="https://cmu-mmml.github.io/">CMU 11-777</a>.</p><p><a href="#main">Back to top</a></p></footer>
+<script src="assets/course-data.js"></script>
+<script src="assets/site.js"></script>
+</body>
+</html>
