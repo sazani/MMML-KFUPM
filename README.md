@@ -18,10 +18,9 @@ Edit `assets/course-data.js`. You can do this on GitHub with the pencil button.
 | To change | Edit |
 | --- | --- |
 | Term, email, office hours, TA | `term` and `info` |
-| Dates and the "This week" marker | `termStart: "YYYY-MM-DD"`, the first day of week 1 |
+| Deadline dates and the "next deadline" banner | `termStart: "YYYY-MM-DD"`, the first day of week 1 |
 | A week moved by a holiday | add `date: "YYYY-MM-DD"` to that week; later weeks follow |
-| Slides | upload to `slides/`, then `slides: [["Lecture 1", "slides/week01.pdf"]]` |
-| Readings | `readings: [["Paper title", "https://..."]]` |
+| Topics | the `topics` list |
 | Homework handouts | upload to `homework/`, then set `link` |
 
 Policies, resources and the course description are plain text in `index.html`. Colours and layout are in `assets/style.css`.
